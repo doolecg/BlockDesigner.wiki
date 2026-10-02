@@ -1,3 +1,27 @@
+# BlockDesigner user guide
+
+BlockDesigner is a Windows editor for Minecraft builds. These pages show how to use it.
+
+**Start here**
+- [Getting started](Getting-Started): install, first launch, settings and updates.
+- [Building like in Minecraft](Building-Like-In-Minecraft): movement, hotbar, place, break and pick, shapes, symmetry.
+- [Controls and keybinds](Controls-And-Keybinds): every default key.
+
+**Editing**
+- [Brushes, selections and BlockEdit](Brushes-Selections-And-BlockEdit)
+- [Layers](Layers)
+- [Reference images](Reference-Images)
+
+**Files and look**
+- [Import and export](Import-And-Export): Litematica, WorldEdit, Create and worldgen data packs.
+- [Camera, look and feel](Camera-Look-And-Feel)
+
+**Plugins and help**
+- [Using plugins](Using-Plugins)
+- [User FAQ](User-FAQ)
+
+---
+
 # BlockDesigner plugin developer wiki
 
 BlockDesigner is a Windows editor for Minecraft builds. A **plugin** is a `.jar` that BlockDesigner loads at startup
@@ -11,8 +35,7 @@ It sits beside the existing plugin documents in the repository and links to them
 - [docs/plugin-api-v2.md](https://github.com/doolecg/BlockDesigner/blob/main/docs/plugin-api-v2.md): the design record for API 2.
 
 Where those and this wiki disagree, the code wins: `plugin-api/src/main/java/io/blockdesigner/plugin` (the API) and
-`app/src/main/java/io/blockdesigner/app/plugins` (the loader and updater). The pages here were checked against the
-code of BlockDesigner 0.4.22 (plugin API 5).
+`app/src/main/java/io/blockdesigner/app/plugins` (the loader and updater).
 
 ## Pages
 

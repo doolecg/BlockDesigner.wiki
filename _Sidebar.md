@@ -1,5 +1,19 @@
 **[Home](Home)**
 
+**User guide**
+- [Getting started](Getting-Started)
+- [Building like in Minecraft](Building-Like-In-Minecraft)
+- [Controls and keybinds](Controls-And-Keybinds)
+- [Brushes, selections and BlockEdit](Brushes-Selections-And-BlockEdit)
+- [Layers](Layers)
+- [Reference images](Reference-Images)
+- [Import and export](Import-And-Export)
+- [Camera, look and feel](Camera-Look-And-Feel)
+- [Using plugins](Using-Plugins)
+- [User FAQ](User-FAQ)
+
+**Plugin developer wiki**
+
 **Start here**
 - [What plugins can do](What-Plugins-Can-Do)
 - [API levels](API-Levels)
